@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flashcards — Latin Master</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="nav-placeholder"></div>
+  <main class="page-wrap">
+    <div class="page-header">
+      <h1>🃏 Flashcards</h1>
+      <p class="text-muted">Repetição espaçada (sistema SM-2) para memorização duradoura.</p>
+    </div>
+
+    <div id="fc-stats" class="mb-3"></div>
+
+    <div class="card mb-3">
+      <div class="card-header"><span class="card-icon">🎮</span><span class="card-title">Iniciar Sessão</span></div>
+      <div class="flex gap-2 flex-wrap">
+        <select id="fc-mode" class="btn btn-ghost" style="border:1px solid var(--parchment-dark);">
+          <option value="due">Para revisar hoje</option>
+          <option value="new">Novas (até 20)</option>
+          <option value="all">Aleatórias (30)</option>
+        </select>
+        <button class="btn btn-primary" id="fc-start">▶ Iniciar</button>
+        <button class="btn btn-outline" id="fc-start-new">✨ Só novas</button>
+        <button class="btn btn-gold" id="fc-start-all">🔀 Aleatório</button>
+      </div>
+    </div>
+
+    <div id="fc-container"></div>
+  </main>
+  <div id="toast-container"></div>
+  <script src="js/nav.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/flashcards.js"></script>
+  <style>
+    .flashcard-inner { height: 300px !important; }
+    .flashcard-front, .flashcard-back { min-height: 300px !important; }
+  </style>
+</body>
+</html>

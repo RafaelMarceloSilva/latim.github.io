@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard — Latin Master</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+  <div id="nav-placeholder"></div>
+  <main class="page-wrap">
+    
+<link rel="stylesheet" href="css/dashboard.css">
+<div class="dash-hero">
+  <div class="dash-hero-avatar" id="hero-avatar">🏛</div>
+  <div>
+    <div class="dash-hero-title" id="hero-title">Salve, Estudante!</div>
+    <div class="dash-hero-subtitle" id="hero-subtitle">Recruta Romano · Nível 1</div>
+    <div class="dash-hero-xp">
+      <div class="dash-hero-xp-label" id="hero-xp-label">0 / 200 XP para o próximo nível</div>
+      <div class="xp-bar-wrap" style="width:260px;"><div class="xp-bar-fill" id="hero-xp-bar" style="width:0%"></div></div>
+    </div>
+  </div>
+</div>
+
+<div class="grid-4 mb-3" id="stats-grid">
+  <div class="stat-card"><div class="stat-card-val" id="stat-words">0</div><div class="stat-card-lbl">Palavras</div></div>
+  <div class="stat-card"><div class="stat-card-val" id="stat-lessons">0</div><div class="stat-card-lbl">Lições</div></div>
+  <div class="stat-card"><div class="stat-card-val" id="stat-streak">0🔥</div><div class="stat-card-lbl">Dias seguidos</div></div>
+  <div class="stat-card"><div class="stat-card-val" id="stat-xp">0</div><div class="stat-card-lbl">XP Total</div></div>
+</div>
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;flex-wrap:wrap;" class="dash-grid">
+  <div>
+    <div class="section-title">Continuar Estudando</div>
+    <div id="level-progress"></div>
+    <a href="lessons.html" class="btn btn-primary btn-full mt-2">📖 Ver todas as lições</a>
+  </div>
+  <div>
+    <div class="section-title">Citação do Dia</div>
+    <div class="qod-card" id="qod"></div>
+    <div class="section-title mt-3">Ações Rápidas</div>
+    <div class="grid-2">
+      <a href="flashcards.html" class="card" style="text-align:center;text-decoration:none;">
+        <div style="font-size:2rem;">🃏</div><div class="text-sm font-latin">Flashcards</div>
+      </a>
+      <a href="exercises.html" class="card" style="text-align:center;text-decoration:none;">
+        <div style="font-size:2rem;">📝</div><div class="text-sm font-latin">Exercícios</div>
+      </a>
+      <a href="dictionary.html" class="card" style="text-align:center;text-decoration:none;">
+        <div style="font-size:2rem;">📚</div><div class="text-sm font-latin">Dicionário</div>
+      </a>
+      <a href="stories.html" class="card" style="text-align:center;text-decoration:none;">
+        <div style="font-size:2rem;">📜</div><div class="text-sm font-latin">Histórias</div>
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="section-title mt-3">Calendário de Estudo</div>
+<div class="card"><div id="study-calendar"></div></div>
+
+<div class="card mt-3" style="display:flex;gap:1rem;flex-wrap:wrap;align-items:center;justify-content:space-between;">
+  <div>
+    <p class="text-sm font-latin" style="color:var(--crimson);">Progresso Salvo</p>
+    <p class="text-xs text-muted">Exporte para fazer backup ou importar em outro dispositivo.</p>
+  </div>
+  <div class="flex gap-2 flex-wrap">
+    <button class="btn btn-outline btn-sm" data-action="export">📤 Exportar</button>
+    <label class="btn btn-ghost btn-sm" style="cursor:pointer;">
+      📥 Importar <input type="file" accept=".json" data-action="import" style="display:none;">
+    </label>
+  </div>
+</div>
+  </main>
+  <div id="toast-container"></div>
+  <script src="js/nav.js"></script>
+    <script src="js/app.js"></script>
+  
+
+<script src="js/progress.js"></script>
+<script>
+(async () => {
+  const s = LM.getState();
+  document.getElementById('hero-title').textContent = 'Salve, ' + s.name + '!';
+  document.getElementById('hero-subtitle').textContent = LM.getTitle() + ' · Nível ' + s.level;
+  document.getElementById('hero-xp-bar').style.width = Math.min(s.xp/s.xpToNext*100,100)+'%';
+  document.getElementById('hero-xp-label').textContent = s.xp + ' / ' + s.xpToNext + ' XP';
+  document.getElementById('stat-words').textContent   = s.wordsLearned.length;
+  document.getElementById('stat-lessons').textContent = s.lessonsCompleted.length;
+  document.getElementById('stat-streak').textContent  = s.streak + (s.streak>0?'🔥':'');
+  document.getElementById('stat-xp').textContent      = LM.fmtNum(s.totalXp);
+
+  // Nível em progresso
+  try {
+    const ld = await LM.loadJSON('data/lessons.json');
+    const lpEl = document.getElementById('level-progress');
+    let html = '';
+    for (const lv of ld.levels.slice(0,4)) {
+      const done  = lv.lessons.filter(l => s.lessonsCompleted.includes(l.id)).length;
+      const total = lv.lessons.length;
+      const pct   = Math.round(done/total*100);
+      html += `<div class="level-card" style="margin-bottom:0.6rem;" onclick="location.href='lessons.html?level=${lv.id}'">
+        <div class="level-icon">${lv.icon}</div>
+        <div class="level-info">
+          <div class="level-title">${lv.title}</div>
+          <div class="level-progress-label">${done}/${total} lições</div>
+          <div class="xp-bar-wrap mt-1" style="height:6px;"><div class="xp-bar-fill" style="width:${pct}%"></div></div>
+        </div>
+        <div>${pct===100?'✅':'▶'}</div>
+      </div>`;
+    }
+    lpEl.innerHTML = html;
+  } catch(e) {}
+
+  // Citação do dia
+  const quotes = [
+    {la:'Alea iacta est.',pt:'A sorte está lançada.',author:'Júlio César'},
+    {la:'Veni, vidi, vici.',pt:'Vim, vi, venci.',author:'Júlio César'},
+    {la:'Dum spiro, spero.',pt:'Enquanto respiro, tenho esperança.',author:'Cícero'},
+    {la:'Carpe diem.',pt:'Aproveita o dia.',author:'Horácio'},
+    {la:'Vita brevis, ars longa.',pt:'A vida é breve, a arte é longa.',author:'Hipócrates (via Sêneca)'},
+    {la:'Cogito, ergo sum.',pt:'Penso, logo existo.',author:'Descartes (lat.)'},
+    {la:'Amor vincit omnia.',pt:'O amor vence tudo.',author:'Virgílio'},
+    {la:'In vino veritas.',pt:'No vinho está a verdade.',author:'Plínio, o Velho'},
+    {la:'Per aspera ad astra.',pt:'Pelos espinhos até as estrelas.',author:'Sêneca'},
+    {la:'Mens sana in corpore sano.',pt:'Mente sã em corpo são.',author:'Juvenal'},
+    {la:'Errare humanum est.',pt:'Errar é humano.',author:'Sêneca'},
+    {la:'Tempus fugit.',pt:'O tempo foge.',author:'Virgílio'},
+    {la:'Fortis Fortuna adiuvat.',pt:'A fortuna ajuda os fortes.',author:'Terêncio'},
+  ];
+  const q = quotes[new Date().getDate() % quotes.length];
+  document.getElementById('qod').innerHTML = `
+    <div class="qod-latin">${q.la}</div>
+    <div class="qod-pt">${q.pt}</div>
+    <div class="qod-author">— ${q.author}</div>
+    <button class="pron-btn classical mt-2" onclick="LM.speak('${q.la}','la')">🔊 Ouvir</button>`;
+
+  // Calendário
+  const studyDates = s.lastStudyDate ? [s.lastStudyDate] : [];
+  renderCalendar('study-calendar', studyDates);
+})();
+</script>
+</body>
+</html>

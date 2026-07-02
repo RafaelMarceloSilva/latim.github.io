@@ -1,0 +1,1127 @@
+{
+  "version": "1.0",
+  "levels": [
+    {
+      "id": "level1",
+      "number": 1,
+      "title": "O Alfabeto Latino",
+      "subtitle": "Aprenda a base de tudo",
+      "icon": "🅐",
+      "xp_reward": 50,
+      "lessons": [
+        {
+          "id": "l1_1",
+          "title": "As Letras Latinas",
+          "description": "O alfabeto romano tem 23 letras. Sem J, V e W.",
+          "content_type": "alphabet",
+          "letters": [
+            {
+              "letter": "A",
+              "name": "a",
+              "classical": "a",
+              "ecclesiastical": "a",
+              "ptbr": "a",
+              "ipa": "a"
+            },
+            {
+              "letter": "B",
+              "name": "be",
+              "classical": "b",
+              "ecclesiastical": "b",
+              "ptbr": "b",
+              "ipa": "b"
+            },
+            {
+              "letter": "C",
+              "name": "ce",
+              "classical": "k (sempre!)",
+              "ecclesiastical": "tch (antes de e,i)",
+              "ptbr": "c/qu",
+              "ipa_c": "k",
+              "ipa_e": "tʃ"
+            },
+            {
+              "letter": "D",
+              "name": "de",
+              "classical": "d",
+              "ecclesiastical": "d",
+              "ptbr": "d",
+              "ipa": "d"
+            },
+            {
+              "letter": "E",
+              "name": "e",
+              "classical": "e aberto",
+              "ecclesiastical": "e",
+              "ptbr": "e",
+              "ipa": "ɛ/eː"
+            },
+            {
+              "letter": "F",
+              "name": "ef",
+              "classical": "f",
+              "ecclesiastical": "f",
+              "ptbr": "f",
+              "ipa": "f"
+            },
+            {
+              "letter": "G",
+              "name": "ge",
+              "classical": "g (sempre!)",
+              "ecclesiastical": "g/dj (antes de e,i)",
+              "ptbr": "g",
+              "ipa_c": "ɡ",
+              "ipa_e": "dʒ"
+            },
+            {
+              "letter": "H",
+              "name": "ha",
+              "classical": "aspiração suave",
+              "ecclesiastical": "mudo",
+              "ptbr": "mudo",
+              "ipa": "h"
+            },
+            {
+              "letter": "I",
+              "name": "i",
+              "classical": "i / y (consoante)",
+              "ecclesiastical": "i",
+              "ptbr": "i",
+              "ipa": "ɪ/j"
+            },
+            {
+              "letter": "K",
+              "name": "ka",
+              "classical": "k (raro)",
+              "ecclesiastical": "k",
+              "ptbr": "k",
+              "ipa": "k"
+            },
+            {
+              "letter": "L",
+              "name": "el",
+              "classical": "l",
+              "ecclesiastical": "l",
+              "ptbr": "l",
+              "ipa": "l"
+            },
+            {
+              "letter": "M",
+              "name": "em",
+              "classical": "m",
+              "ecclesiastical": "m",
+              "ptbr": "m",
+              "ipa": "m"
+            },
+            {
+              "letter": "N",
+              "name": "en",
+              "classical": "n",
+              "ecclesiastical": "n",
+              "ptbr": "n",
+              "ipa": "n"
+            },
+            {
+              "letter": "O",
+              "name": "o",
+              "classical": "o aberto",
+              "ecclesiastical": "o",
+              "ptbr": "o",
+              "ipa": "ɔ/oː"
+            },
+            {
+              "letter": "P",
+              "name": "pe",
+              "classical": "p",
+              "ecclesiastical": "p",
+              "ptbr": "p",
+              "ipa": "p"
+            },
+            {
+              "letter": "Q",
+              "name": "qu",
+              "classical": "qu (sempre /kw/)",
+              "ecclesiastical": "qu",
+              "ptbr": "cu",
+              "ipa": "kʷ"
+            },
+            {
+              "letter": "R",
+              "name": "er",
+              "classical": "r vibrante",
+              "ecclesiastical": "r",
+              "ptbr": "r",
+              "ipa": "r"
+            },
+            {
+              "letter": "S",
+              "name": "es",
+              "classical": "s (sempre surdo)",
+              "ecclesiastical": "s",
+              "ptbr": "s",
+              "ipa": "s"
+            },
+            {
+              "letter": "T",
+              "name": "te",
+              "classical": "t",
+              "ecclesiastical": "ts (antes de i+vogal)",
+              "ptbr": "t",
+              "ipa_c": "t",
+              "ipa_e": "ts"
+            },
+            {
+              "letter": "V",
+              "name": "u/uve",
+              "classical": "u (vogal) ou w (consoante)",
+              "ecclesiastical": "v",
+              "ptbr": "u/v",
+              "ipa_c": "ʊ/w",
+              "ipa_e": "v"
+            },
+            {
+              "letter": "X",
+              "name": "ix",
+              "classical": "ks",
+              "ecclesiastical": "ks",
+              "ptbr": "cs/x",
+              "ipa": "ks"
+            },
+            {
+              "letter": "Y",
+              "name": "ípsilon",
+              "classical": "ü (grego)",
+              "ecclesiastical": "i",
+              "ptbr": "i",
+              "ipa": "ʏ"
+            },
+            {
+              "letter": "Z",
+              "name": "zeta",
+              "classical": "dz (grego)",
+              "ecclesiastical": "z",
+              "ptbr": "z",
+              "ipa": "dz"
+            }
+          ],
+          "key_rules": [
+            "C é sempre /k/ no latim clássico: CAESAR = 'KAISAR' (não 'Sésar')",
+            "V não existe como consoante no clássico: VITA = 'UITA' (/ˈwi.ta/)",
+            "G é sempre /g/: GEMMA = 'GEMMA' (não 'JEma')",
+            "AE soa como 'ai': CAESAR = 'KAI-sar'",
+            "No eclesiástico: C antes de e/i = 'tch', G antes de e/i = 'dj'"
+          ],
+          "examples": [
+            {
+              "word": "VITA",
+              "classical": "UÍ-ta (a vida)",
+              "ecclesiastical": "VÍ-ta",
+              "ptbr": "uíta"
+            },
+            {
+              "word": "CAESAR",
+              "classical": "KAI-sar (César)",
+              "ecclesiastical": "TCHÉ-zar",
+              "ptbr": "cáizar"
+            },
+            {
+              "word": "CAELUM",
+              "classical": "KAI-lum (céu)",
+              "ecclesiastical": "TCHÉ-lum",
+              "ptbr": "káilum"
+            },
+            {
+              "word": "AQUA",
+              "classical": "AK-kua (água)",
+              "ecclesiastical": "ÁK-kua",
+              "ptbr": "ácua"
+            },
+            {
+              "word": "GLORIA",
+              "classical": "GLÓRIA (glória)",
+              "ecclesiastical": "GLÓRIA",
+              "ptbr": "glória"
+            }
+          ]
+        },
+        {
+          "id": "l1_2",
+          "title": "Vogais Longas e Breves",
+          "description": "Em latim, a quantidade vocálica muda o significado. Ā ≠ A.",
+          "content_type": "vowels",
+          "vowels": [
+            {
+              "symbol": "A/Ā",
+              "short_ex": "malum (maçã)",
+              "long_ex": "mānus (mão)",
+              "rule": "Vogal longa dura o dobro"
+            },
+            {
+              "symbol": "E/Ē",
+              "short_ex": "lego (eu leio)",
+              "long_ex": "lēge (pela lei)",
+              "rule": ""
+            },
+            {
+              "symbol": "I/Ī",
+              "short_ex": "liber (livro)",
+              "long_ex": "lībĕr (livre)",
+              "rule": ""
+            },
+            {
+              "symbol": "O/Ō",
+              "short_ex": "os (boca)",
+              "long_ex": "ōs (osso)",
+              "rule": ""
+            },
+            {
+              "symbol": "U/Ū",
+              "short_ex": "mulum (mula)",
+              "long_ex": "mūlum (arranhão)",
+              "rule": ""
+            }
+          ],
+          "diphthongs": [
+            {
+              "symbol": "AE",
+              "sound": "AI",
+              "example": "saeculum → século"
+            },
+            {
+              "symbol": "OE",
+              "sound": "OI",
+              "example": "poena → pena, punição"
+            },
+            {
+              "symbol": "AU",
+              "sound": "AU",
+              "example": "aurum → ouro"
+            },
+            {
+              "symbol": "EU",
+              "sound": "EÚ",
+              "example": "Europa → Europa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "level2",
+      "number": 2,
+      "title": "Vocabulário Básico",
+      "subtitle": "Suas primeiras 50 palavras em latim",
+      "icon": "📖",
+      "xp_reward": 100,
+      "lessons": [
+        {
+          "id": "l2_1",
+          "title": "Saudações e Despedidas",
+          "word_ids": [
+            "v001",
+            "v002"
+          ],
+          "phrases": [
+            {
+              "latin": "Salve!",
+              "pt": "Olá! / Salve!",
+              "note": "Para uma pessoa"
+            },
+            {
+              "latin": "Salvete!",
+              "pt": "Olá! (plural)",
+              "note": "Para mais de uma pessoa"
+            },
+            {
+              "latin": "Ave!",
+              "pt": "Salve! / Olá!",
+              "note": "Formal, saudação imperial"
+            },
+            {
+              "latin": "Vale!",
+              "pt": "Adeus! / Até logo!",
+              "note": "Para uma pessoa"
+            },
+            {
+              "latin": "Valete!",
+              "pt": "Adeus! (plural)",
+              "note": "Para mais de uma pessoa"
+            },
+            {
+              "latin": "Quid agis?",
+              "pt": "Como vai? / O que estás fazendo?",
+              "note": "Informal"
+            },
+            {
+              "latin": "Bene valeo.",
+              "pt": "Vou bem.",
+              "note": "Resposta padrão"
+            },
+            {
+              "latin": "Gratias tibi ago.",
+              "pt": "Agradeço-te.",
+              "note": "Obrigado"
+            }
+          ]
+        },
+        {
+          "id": "l2_2",
+          "title": "Pessoas e Família",
+          "word_ids": [
+            "v003",
+            "v009",
+            "v017",
+            "v025",
+            "v020",
+            "v028",
+            "v029",
+            "v019",
+            "v011",
+            "v021"
+          ],
+          "mini_dialogue": [
+            {
+              "latin": "Quis es?",
+              "pt": "Quem és tu?"
+            },
+            {
+              "latin": "Discipulus sum.",
+              "pt": "Sou aluno."
+            },
+            {
+              "latin": "Et tu?",
+              "pt": "E tu?"
+            },
+            {
+              "latin": "Puella sum.",
+              "pt": "Sou (uma) menina."
+            }
+          ]
+        },
+        {
+          "id": "l2_3",
+          "title": "O Mundo Natural",
+          "word_ids": [
+            "v004",
+            "v005",
+            "v006",
+            "v007",
+            "v008",
+            "v033"
+          ],
+          "culture_note": "Os romanos viam a natureza como habitada por divindades. Aqua (água) era sagrada nas fontes e termais. Terra Mater (Mãe Terra) era adorada. Sol e Luna eram deuses."
+        },
+        {
+          "id": "l2_4",
+          "title": "Em casa e na Cidade",
+          "word_ids": [
+            "v036",
+            "v014",
+            "v034",
+            "v013",
+            "v050",
+            "v049",
+            "v051"
+          ],
+          "culture_note": "A domus romana era organizada em torno do atrium (átrio) com um impluvium (piscina central). A Urbs por excelência era Roma, a Cidade Eterna."
+        },
+        {
+          "id": "l2_5",
+          "title": "Adjetivos Essenciais",
+          "word_ids": [
+            "v038",
+            "v039",
+            "v040",
+            "v041",
+            "v042",
+            "v043",
+            "v044",
+            "v045"
+          ],
+          "grammar_note": "Em latim, os adjetivos concordam em gênero, número e CASO com o substantivo que qualificam: bonus puer, bona puella, bonum verbum."
+        }
+      ]
+    },
+    {
+      "id": "level3",
+      "number": 3,
+      "title": "Números e Tempo",
+      "subtitle": "Contar e medir como os romanos",
+      "icon": "🔢",
+      "xp_reward": 80,
+      "lessons": [
+        {
+          "id": "l3_1",
+          "title": "Números de 1 a 10",
+          "word_ids": [
+            "v070",
+            "v071",
+            "v072",
+            "v073",
+            "v074",
+            "v075",
+            "v076",
+            "v077",
+            "v078",
+            "v079"
+          ],
+          "roman_numerals": [
+            {
+              "arabic": 1,
+              "roman": "I",
+              "word": "unus"
+            },
+            {
+              "arabic": 2,
+              "roman": "II",
+              "word": "duo"
+            },
+            {
+              "arabic": 3,
+              "roman": "III",
+              "word": "tres"
+            },
+            {
+              "arabic": 4,
+              "roman": "IV",
+              "word": "quattuor"
+            },
+            {
+              "arabic": 5,
+              "roman": "V",
+              "word": "quinque"
+            },
+            {
+              "arabic": 6,
+              "roman": "VI",
+              "word": "sex"
+            },
+            {
+              "arabic": 7,
+              "roman": "VII",
+              "word": "septem"
+            },
+            {
+              "arabic": 8,
+              "roman": "VIII",
+              "word": "octo"
+            },
+            {
+              "arabic": 9,
+              "roman": "IX",
+              "word": "novem"
+            },
+            {
+              "arabic": 10,
+              "roman": "X",
+              "word": "decem"
+            }
+          ],
+          "roman_numeral_rules": [
+            "I, V, X, L, C, D, M são os símbolos básicos",
+            "Subtrativo: IV = 4 (1 antes do 5), IX = 9 (1 antes do 10)",
+            "Aditivo: VI = 6, XI = 11",
+            "Nunca mais de 3 iguais seguidos: III ✓, IIII ✗"
+          ]
+        },
+        {
+          "id": "l3_2",
+          "title": "Números Maiores",
+          "word_ids": [
+            "v080"
+          ],
+          "larger_numbers": [
+            {
+              "arabic": 11,
+              "roman": "XI",
+              "word": "undecim"
+            },
+            {
+              "arabic": 12,
+              "roman": "XII",
+              "word": "duodecim"
+            },
+            {
+              "arabic": 20,
+              "roman": "XX",
+              "word": "viginti"
+            },
+            {
+              "arabic": 30,
+              "roman": "XXX",
+              "word": "triginta"
+            },
+            {
+              "arabic": 40,
+              "roman": "XL",
+              "word": "quadraginta"
+            },
+            {
+              "arabic": 50,
+              "roman": "L",
+              "word": "quinquaginta"
+            },
+            {
+              "arabic": 100,
+              "roman": "C",
+              "word": "centum"
+            },
+            {
+              "arabic": 500,
+              "roman": "D",
+              "word": "quingenti"
+            },
+            {
+              "arabic": 1000,
+              "roman": "M",
+              "word": "mille"
+            }
+          ],
+          "fun_fact": "MMXXVI = 2026 em algarismos romanos! M=1000, M=1000, X=10, X=10, V=5, I=1"
+        },
+        {
+          "id": "l3_3",
+          "title": "O Calendário Romano",
+          "content_type": "calendar",
+          "months": [
+            {
+              "latin": "Ianuarius",
+              "pt": "Janeiro",
+              "origin": "Deus Janus (duas faces)"
+            },
+            {
+              "latin": "Februarius",
+              "pt": "Fevereiro",
+              "origin": "Februa, festa de purificação"
+            },
+            {
+              "latin": "Martius",
+              "pt": "Março",
+              "origin": "Deus Marte (da guerra)"
+            },
+            {
+              "latin": "Aprilis",
+              "pt": "Abril",
+              "origin": "Incerta; possivelmente Afrodite"
+            },
+            {
+              "latin": "Maius",
+              "pt": "Maio",
+              "origin": "Deusa Maia"
+            },
+            {
+              "latin": "Iunius",
+              "pt": "Junho",
+              "origin": "Deusa Juno"
+            },
+            {
+              "latin": "Quintilis (Iulius)",
+              "pt": "Julho",
+              "origin": "5º mês → Júlio César"
+            },
+            {
+              "latin": "Sextilis (Augustus)",
+              "pt": "Agosto",
+              "origin": "6º mês → Augusto"
+            },
+            {
+              "latin": "September",
+              "pt": "Setembro",
+              "origin": "Septem = sete (7º mês original)"
+            },
+            {
+              "latin": "October",
+              "pt": "Outubro",
+              "origin": "Octo = oito (8º mês original)"
+            },
+            {
+              "latin": "November",
+              "pt": "Novembro",
+              "origin": "Novem = nove (9º mês original)"
+            },
+            {
+              "latin": "December",
+              "pt": "Dezembro",
+              "origin": "Decem = dez (10º mês original)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "level4",
+      "number": 4,
+      "title": "Frases Básicas",
+      "subtitle": "Suas primeiras frases em latim",
+      "icon": "💬",
+      "xp_reward": 120,
+      "lessons": [
+        {
+          "id": "l4_1",
+          "title": "Estrutura da Frase Latina",
+          "grammar_note": "Em latim, a ORDEM das palavras é livre! O significado é dado pelas TERMINAÇÕES (casos), não pela posição. Mas a ordem mais comum é: SUJEITO – OBJETO – VERBO.",
+          "examples": [
+            {
+              "latin": "Puella aquam portat.",
+              "pt": "A menina carrega água.",
+              "analysis": {
+                "subject": "Puella (nominativo)",
+                "object": "aquam (acusativo)",
+                "verb": "portat"
+              }
+            },
+            {
+              "latin": "Puer librum legit.",
+              "pt": "O menino lê o livro.",
+              "analysis": {
+                "subject": "Puer (nominativo)",
+                "object": "librum (acusativo)",
+                "verb": "legit"
+              }
+            },
+            {
+              "latin": "Mater filium amat.",
+              "pt": "A mãe ama o filho.",
+              "analysis": {
+                "subject": "Mater (nominativo)",
+                "object": "filium (acusativo)",
+                "verb": "amat"
+              }
+            },
+            {
+              "latin": "Magister discipulos docet.",
+              "pt": "O mestre ensina os alunos.",
+              "analysis": {
+                "subject": "Magister (nominativo)",
+                "object": "discipulos (acusativo)",
+                "verb": "docet"
+              }
+            }
+          ],
+          "word_ids": [
+            "v054",
+            "v055",
+            "v056",
+            "v057",
+            "v058",
+            "v059",
+            "v061",
+            "v062",
+            "v063",
+            "v064",
+            "v065",
+            "v066",
+            "v067",
+            "v068"
+          ]
+        },
+        {
+          "id": "l4_2",
+          "title": "Perguntas em Latim",
+          "questions": [
+            {
+              "latin": "Quis?",
+              "pt": "Quem?"
+            },
+            {
+              "latin": "Quid?",
+              "pt": "O quê?"
+            },
+            {
+              "latin": "Ubi?",
+              "pt": "Onde?"
+            },
+            {
+              "latin": "Quando?",
+              "pt": "Quando?"
+            },
+            {
+              "latin": "Cur?",
+              "pt": "Por quê?"
+            },
+            {
+              "latin": "Quomodo?",
+              "pt": "Como?"
+            },
+            {
+              "latin": "Quot?",
+              "pt": "Quantos?"
+            },
+            {
+              "latin": "Quantum?",
+              "pt": "Quanto?"
+            }
+          ],
+          "example_dialogues": [
+            {
+              "q_la": "Quis est?",
+              "q_pt": "Quem é?",
+              "a_la": "Magister est.",
+              "a_pt": "É o mestre."
+            },
+            {
+              "q_la": "Ubi est puer?",
+              "q_pt": "Onde está o menino?",
+              "a_la": "Puer in horto est.",
+              "a_pt": "O menino está no jardim."
+            },
+            {
+              "q_la": "Quid facis?",
+              "q_pt": "O que você faz?",
+              "a_la": "Librum lego.",
+              "a_pt": "Leio um livro."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "level5",
+      "number": 5,
+      "title": "Os Casos",
+      "subtitle": "O coração da gramática latina",
+      "icon": "⚖️",
+      "xp_reward": 150,
+      "lessons": [
+        {
+          "id": "l5_1",
+          "title": "O que são Casos?",
+          "intro": "Em português, sabemos a função da palavra pela POSIÇÃO na frase. Em latim, sabemos pela TERMINAÇÃO. Isso se chama CASO.",
+          "cases": [
+            {
+              "name": "Nominativo",
+              "function": "Sujeito",
+              "question": "Quem? O quê?",
+              "example_la": "Puella cantat.",
+              "example_pt": "A menina canta.",
+              "tip": "A menina FAZ a ação"
+            },
+            {
+              "name": "Vocativo",
+              "function": "Chamamento",
+              "question": "Ó quem?",
+              "example_la": "Salve, puella!",
+              "example_pt": "Olá, menina!",
+              "tip": "Chama, invoca alguém"
+            },
+            {
+              "name": "Acusativo",
+              "function": "Objeto direto / direção",
+              "question": "Quem? O quê? Para onde?",
+              "example_la": "Puellam video.",
+              "example_pt": "Vejo a menina.",
+              "tip": "Recebe a ação do verbo"
+            },
+            {
+              "name": "Genitivo",
+              "function": "Posse / relação",
+              "question": "De quem? De quê?",
+              "example_la": "Liber puellae.",
+              "example_pt": "O livro da menina.",
+              "tip": "Equivale ao 'de' português"
+            },
+            {
+              "name": "Dativo",
+              "function": "Objeto indireto",
+              "question": "Para quem? A quem?",
+              "example_la": "Puellae librum do.",
+              "example_pt": "Dou o livro à menina.",
+              "tip": "Beneficiário da ação"
+            },
+            {
+              "name": "Ablativo",
+              "function": "Circunstâncias (com, por, em, de...)",
+              "question": "Com quem? Por quê? Onde? Quando?",
+              "example_la": "Cum puella ambulo.",
+              "example_pt": "Caminho com a menina.",
+              "tip": "O caso mais versátil!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "level6",
+      "number": 6,
+      "title": "As Declinações",
+      "subtitle": "5 grupos de substantivos",
+      "icon": "📋",
+      "xp_reward": 200,
+      "lessons": [
+        {
+          "id": "l6_1",
+          "title": "Primeira Declinação",
+          "paradigm_word": "puella (menina)",
+          "marker": "genitivo singular em -ae",
+          "gender_rule": "Geralmente femininos. Exceções: nauta (marinheiro), poeta (poeta) são masculinos.",
+          "table": {
+            "columns": [
+              "Caso",
+              "Singular",
+              "Plural",
+              "Uso"
+            ],
+            "rows": [
+              [
+                "Nominativo",
+                "puell-a",
+                "puell-ae",
+                "Sujeito"
+              ],
+              [
+                "Vocativo",
+                "puell-a",
+                "puell-ae",
+                "Chamamento"
+              ],
+              [
+                "Acusativo",
+                "puell-am",
+                "puell-as",
+                "Objeto direto"
+              ],
+              [
+                "Genitivo",
+                "puell-ae",
+                "puell-arum",
+                "Posse (de)"
+              ],
+              [
+                "Dativo",
+                "puell-ae",
+                "puell-is",
+                "Objeto indireto (para)"
+              ],
+              [
+                "Ablativo",
+                "puell-a",
+                "puell-is",
+                "Circunstâncias"
+              ]
+            ]
+          },
+          "memory_trick": "a, ae, am, ae, ae, a / ae, ae, as, arum, is, is"
+        },
+        {
+          "id": "l6_2",
+          "title": "Segunda Declinação",
+          "paradigm_word": "puer (menino) e liber (livro)",
+          "marker": "genitivo singular em -i",
+          "gender_rule": "Masculinos em -us/-er e neutros em -um.",
+          "tables": {
+            "masculine": {
+              "word": "puer, pueri (m.)",
+              "rows": [
+                [
+                  "Nominativo",
+                  "puer",
+                  "pueri"
+                ],
+                [
+                  "Vocativo",
+                  "puer",
+                  "pueri"
+                ],
+                [
+                  "Acusativo",
+                  "puerum",
+                  "pueros"
+                ],
+                [
+                  "Genitivo",
+                  "pueri",
+                  "puerorum"
+                ],
+                [
+                  "Dativo",
+                  "puero",
+                  "pueris"
+                ],
+                [
+                  "Ablativo",
+                  "puero",
+                  "pueris"
+                ]
+              ]
+            },
+            "neuter": {
+              "word": "verbum, verbi (n.)",
+              "rows": [
+                [
+                  "Nominativo",
+                  "verbum",
+                  "verba"
+                ],
+                [
+                  "Vocativo",
+                  "verbum",
+                  "verba"
+                ],
+                [
+                  "Acusativo",
+                  "verbum",
+                  "verba"
+                ],
+                [
+                  "Genitivo",
+                  "verbi",
+                  "verborum"
+                ],
+                [
+                  "Dativo",
+                  "verbo",
+                  "verbis"
+                ],
+                [
+                  "Ablativo",
+                  "verbo",
+                  "verbis"
+                ]
+              ]
+            }
+          },
+          "memory_trick": "Neutros: Nom=Voc=Ac sempre iguais! Plural neutro sempre em -a."
+        }
+      ]
+    },
+    {
+      "id": "level7",
+      "number": 7,
+      "title": "Os Verbos",
+      "subtitle": "4 conjugações e os tempos verbais",
+      "icon": "⚡",
+      "xp_reward": 200,
+      "lessons": [
+        {
+          "id": "l7_1",
+          "title": "Presente do Indicativo — 1ª Conjugação",
+          "intro": "O paradigma de todos os verbos é AMARE (amar). Radical: am-",
+          "conjugation": {
+            "infinitive": "amare",
+            "stem": "am-",
+            "ending_marker": "-are",
+            "present": {
+              "singular": [
+                {
+                  "person": "1ª",
+                  "latin": "am-o",
+                  "pt": "eu amo",
+                  "ending": "-o"
+                },
+                {
+                  "person": "2ª",
+                  "latin": "am-as",
+                  "pt": "tu amas",
+                  "ending": "-as"
+                },
+                {
+                  "person": "3ª",
+                  "latin": "am-at",
+                  "pt": "ele/ela ama",
+                  "ending": "-at"
+                }
+              ],
+              "plural": [
+                {
+                  "person": "1ª",
+                  "latin": "am-amus",
+                  "pt": "nós amamos",
+                  "ending": "-amus"
+                },
+                {
+                  "person": "2ª",
+                  "latin": "am-atis",
+                  "pt": "vós amais",
+                  "ending": "-atis"
+                },
+                {
+                  "person": "3ª",
+                  "latin": "am-ant",
+                  "pt": "eles/elas amam",
+                  "ending": "-ant"
+                }
+              ]
+            }
+          },
+          "tip": "Basta memorizar: -o, -as, -at, -amus, -atis, -ant"
+        },
+        {
+          "id": "l7_2",
+          "title": "O Verbo SUM (ser/estar)",
+          "intro": "O verbo mais importante e irregular. Sem ele, não há predicado!",
+          "conjugation": {
+            "infinitive": "esse",
+            "stem": "(irregular)",
+            "present": {
+              "singular": [
+                {
+                  "person": "1ª",
+                  "latin": "sum",
+                  "pt": "eu sou/estou",
+                  "note": "Raiz *es-"
+                },
+                {
+                  "person": "2ª",
+                  "latin": "es",
+                  "pt": "tu és/estás",
+                  "note": ""
+                },
+                {
+                  "person": "3ª",
+                  "latin": "est",
+                  "pt": "ele/ela é/está",
+                  "note": "O mais usado"
+                }
+              ],
+              "plural": [
+                {
+                  "person": "1ª",
+                  "latin": "sumus",
+                  "pt": "nós somos/estamos",
+                  "note": ""
+                },
+                {
+                  "person": "2ª",
+                  "latin": "estis",
+                  "pt": "vós sois/estais",
+                  "note": ""
+                },
+                {
+                  "person": "3ª",
+                  "latin": "sunt",
+                  "pt": "eles/elas são/estão",
+                  "note": ""
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "level8",
+      "number": 8,
+      "title": "Leitura",
+      "subtitle": "Textos reais em latim",
+      "icon": "📜",
+      "xp_reward": 300,
+      "lessons": [
+        {
+          "id": "l8_1",
+          "title": "Fabulae Faciles: Cornelia et Marcus",
+          "story_id": "story_001"
+        },
+        {
+          "id": "l8_2",
+          "title": "Roma Antiqua",
+          "story_id": "story_002"
+        },
+        {
+          "id": "l8_3",
+          "title": "De Amicitia (excerto adaptado)",
+          "story_id": "story_003"
+        }
+      ]
+    }
+  ]
+}

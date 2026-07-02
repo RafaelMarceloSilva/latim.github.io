@@ -1,0 +1,299 @@
+{
+  "stories": [
+    {
+      "id": "story_001",
+      "title": "Cornelia et Marcus",
+      "level": "iniciante",
+      "xp": 50,
+      "intro": "Uma história simples sobre dois amigos que vai ensinar as frases mais básicas do latim.",
+      "sentences": [
+        {
+          "id": 1,
+          "la": "Cornelia puella Romana est.",
+          "lit": "Cornélia menina romana é.",
+          "nat": "Cornélia é uma menina romana.",
+          "vocab": {
+            "Cornelia": "Cornélia (nome próprio)",
+            "puella": "menina",
+            "Romana": "romana",
+            "est": "é"
+          }
+        },
+        {
+          "id": 2,
+          "la": "Marcus puer Romanus est.",
+          "lit": "Marco menino romano é.",
+          "nat": "Marco é um menino romano.",
+          "vocab": {
+            "Marcus": "Marco (nome próprio)",
+            "puer": "menino",
+            "Romanus": "romano"
+          }
+        },
+        {
+          "id": 3,
+          "la": "Cornelia et Marcus amici sunt.",
+          "lit": "Cornélia e Marco amigos são.",
+          "nat": "Cornélia e Marco são amigos.",
+          "vocab": {
+            "et": "e",
+            "amici": "amigos (plural de amicus)",
+            "sunt": "são"
+          }
+        },
+        {
+          "id": 4,
+          "la": "Cornelia in horto est.",
+          "lit": "Cornélia em jardim está.",
+          "nat": "Cornélia está no jardim.",
+          "vocab": {
+            "in": "em",
+            "horto": "no jardim (hortus, ablativo)"
+          }
+        },
+        {
+          "id": 5,
+          "la": "Marcus librum legit.",
+          "lit": "Marco livro lê.",
+          "nat": "Marco está lendo um livro.",
+          "vocab": {
+            "librum": "livro (acusativo)",
+            "legit": "lê (3ª pessoa do singular)"
+          }
+        },
+        {
+          "id": 6,
+          "la": "\"Marce!\" Cornelia clamat.",
+          "lit": "Marco! Cornélia grita.",
+          "nat": "— Marco! — Cornélia chama.",
+          "vocab": {
+            "Marce": "Marco! (vocativo)",
+            "clamat": "chama, grita"
+          }
+        },
+        {
+          "id": 7,
+          "la": "\"Salve, Cornelia!\" Marcus respondet.",
+          "lit": "Olá Cornélia! Marco responde.",
+          "nat": "— Olá, Cornélia! — Marco responde.",
+          "vocab": {
+            "Salve": "Olá!",
+            "respondet": "responde"
+          }
+        },
+        {
+          "id": 8,
+          "la": "Cornelia aquam portat.",
+          "lit": "Cornélia água carrega.",
+          "nat": "Cornélia carrega água.",
+          "vocab": {
+            "aquam": "água (acusativo de aqua)",
+            "portat": "carrega"
+          }
+        },
+        {
+          "id": 9,
+          "la": "Marcus aquam bibit.",
+          "lit": "Marco água bebe.",
+          "nat": "Marco bebe a água.",
+          "vocab": {
+            "bibit": "bebe"
+          }
+        },
+        {
+          "id": 10,
+          "la": "\"Gratias tibi ago!\" Marcus dicit.",
+          "lit": "Graças a-ti faço! Marco diz.",
+          "nat": "— Muito obrigado! — diz Marco.",
+          "vocab": {
+            "Gratias": "graças",
+            "tibi": "a ti",
+            "ago": "faço, presto",
+            "dicit": "diz"
+          }
+        }
+      ],
+      "grammar_notes": [
+        "O vocativo de Marcus é Marce (terminação -e na 2ª declinação masculina)",
+        "Aquam = acusativo singular de aqua: a água RECEBE a ação de 'carregar'",
+        "Est = 3ª pessoa singular de sum; sunt = plural"
+      ],
+      "vocabulary_summary": [
+        "puella (menina)",
+        "puer (menino)",
+        "amici (amigos)",
+        "hortus (jardim)",
+        "liber (livro)",
+        "aqua (água)"
+      ]
+    },
+    {
+      "id": "story_002",
+      "title": "Roma Antiqua",
+      "level": "iniciante-médio",
+      "xp": 80,
+      "intro": "Uma breve descrição de Roma no auge do Império.",
+      "sentences": [
+        {
+          "id": 1,
+          "la": "Roma urbs magna et antiqua est.",
+          "lit": "Roma cidade grande e antiga é.",
+          "nat": "Roma é uma cidade grande e antiga.",
+          "vocab": {
+            "magna": "grande",
+            "antiqua": "antiga"
+          }
+        },
+        {
+          "id": 2,
+          "la": "In Roma multae viae sunt.",
+          "lit": "Em Roma muitas ruas são.",
+          "nat": "Em Roma há muitas ruas.",
+          "vocab": {
+            "multae": "muitas",
+            "viae": "ruas (nominativo plural de via)"
+          }
+        },
+        {
+          "id": 3,
+          "la": "Via Appia via famosa est.",
+          "lit": "Via Ápia via famosa é.",
+          "nat": "A Via Ápia é uma estrada famosa.",
+          "vocab": {
+            "Via Appia": "a Via Ápia",
+            "famosa": "famosa"
+          }
+        },
+        {
+          "id": 4,
+          "la": "Colosseum amphitheatrum ingens est.",
+          "lit": "Coliseu anfiteatro enorme é.",
+          "nat": "O Coliseu é um anfiteatro enorme.",
+          "vocab": {
+            "Colosseum": "Coliseu",
+            "amphitheatrum": "anfiteatro",
+            "ingens": "enorme, gigantesco"
+          }
+        },
+        {
+          "id": 5,
+          "la": "Cives Romani in amphitheatro ludos spectant.",
+          "lit": "Cidadãos romanos em anfiteatro jogos assistem.",
+          "nat": "Os cidadãos romanos assistem aos jogos no anfiteatro.",
+          "vocab": {
+            "Cives Romani": "cidadãos romanos",
+            "ludos": "jogos (acusativo plural)",
+            "spectant": "assistem, olham"
+          }
+        },
+        {
+          "id": 6,
+          "la": "Aqua per aquaeductus in urbem fluit.",
+          "lit": "Água por aquedutos para a cidade flui.",
+          "nat": "A água flui para a cidade pelos aquedutos.",
+          "vocab": {
+            "aquaeductus": "aquedutos",
+            "fluit": "flui, corre"
+          }
+        },
+        {
+          "id": 7,
+          "la": "Roma aeterna est.",
+          "lit": "Roma eterna é.",
+          "nat": "Roma é eterna.",
+          "vocab": {
+            "aeterna": "eterna"
+          }
+        }
+      ],
+      "grammar_notes": [
+        "'Multae viae sunt' = 'há muitas ruas' — o latim usa o verbo 'ser' onde o português usa 'haver'",
+        "'Spectant' = 3ª pessoa plural do presente de spectare (1ª conjugação)"
+      ],
+      "vocabulary_summary": [
+        "urbs (cidade)",
+        "via (rua, estrada)",
+        "amphitheatrum (anfiteatro)",
+        "ciuis (cidadão)",
+        "aqua (água)",
+        "aquaeductus (aqueduto)"
+      ]
+    },
+    {
+      "id": "story_003",
+      "title": "De Amicitia",
+      "level": "médio",
+      "xp": 120,
+      "intro": "Adaptação do clássico de Cícero sobre a amizade.",
+      "sentences": [
+        {
+          "id": 1,
+          "la": "Amicitia inter homines maxima est.",
+          "lit": "Amizade entre homens máxima é.",
+          "nat": "A amizade entre os homens é suprema.",
+          "vocab": {
+            "Amicitia": "amizade",
+            "inter": "entre",
+            "homines": "homens (acusativo plural)",
+            "maxima": "máxima, a maior"
+          }
+        },
+        {
+          "id": 2,
+          "la": "Sine amicitia vita tristis et sola est.",
+          "lit": "Sem amizade vida triste e solitária é.",
+          "nat": "Sem amizade, a vida é triste e solitária.",
+          "vocab": {
+            "Sine": "sem (+ ablativo)",
+            "tristis": "triste",
+            "sola": "solitária, só"
+          }
+        },
+        {
+          "id": 3,
+          "la": "Amicus verus rarus est.",
+          "lit": "Amigo verdadeiro raro é.",
+          "nat": "Um amigo verdadeiro é raro.",
+          "vocab": {
+            "verus": "verdadeiro",
+            "rarus": "raro"
+          }
+        },
+        {
+          "id": 4,
+          "la": "Amicus est alter ego.",
+          "lit": "Amigo é outro eu.",
+          "nat": "Um amigo é um outro eu.",
+          "vocab": {
+            "alter": "outro",
+            "ego": "eu"
+          },
+          "famous_quote": true
+        },
+        {
+          "id": 5,
+          "la": "In adversis amici fidi necessarii sunt.",
+          "lit": "Em adversidades amigos fiéis necessários são.",
+          "nat": "Nas adversidades, os amigos fiéis são necessários.",
+          "vocab": {
+            "adversis": "adversidades, dificuldades (ablativo)",
+            "fidi": "fiéis",
+            "necessarii": "necessários"
+          }
+        }
+      ],
+      "grammar_notes": [
+        "'Sine' é preposição que rege o ABLATIVO: 'sine amicitia' (ablativo de amicitia)",
+        "'Alter ego' é uma expressão latina ainda usada em português e inglês!"
+      ],
+      "vocabulary_summary": [
+        "amicitia (amizade)",
+        "homo (homem, ser humano)",
+        "sine (sem)",
+        "verus (verdadeiro)",
+        "alter (outro)",
+        "ego (eu)"
+      ]
+    }
+  ]
+}

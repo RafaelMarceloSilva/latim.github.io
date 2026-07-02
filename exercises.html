@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercícios — Latin Master</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="nav-placeholder"></div>
+  <main class="page-wrap">
+    <div class="page-header">
+      <h1>📝 Exercícios</h1>
+      <p class="text-muted">Múltipla escolha, tradução, complete a frase e mais.</p>
+    </div>
+    <div class="flex gap-2 items-center mb-3 flex-wrap">
+      <select id="ex-filter-cat" class="btn btn-ghost" style="border:1px solid var(--parchment-dark);"></select>
+      <select id="ex-filter-level" class="btn btn-ghost" style="border:1px solid var(--parchment-dark);"></select>
+      <span class="text-sm text-muted" id="ex-score"></span>
+    </div>
+    <div id="ex-container"></div>
+  </main>
+  <div id="toast-container"></div>
+  <script src="js/nav.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/exercises.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+/* ── Dark Mode — Tema Noite Romana ── */
+body.dark-mode {
+  --parchment:      #1A1208;
+  --parchment-dark: #251A0D;
+  --parchment-deep: #2E2010;
+  --ink:            #F0E0C0;
+  --ink-light:      #C8A878;
+  --crimson:        #E05050;
+  --crimson-light:  #FF7070;
+  --gold:           #E6C56B;
+  --gold-light:     #FFD980;
+  --stone:          #8A7A6A;
+  --stone-light:    #6A5A4A;
+  --white:          #241808;
+  --shadow:         rgba(0,0,0,0.4);
+  --shadow-deep:    rgba(0,0,0,0.65);
+  background-image: none;
+}
+body.dark-mode .nav { background: #0D0A04; border-bottom-color: var(--gold); }
+body.dark-mode .card { background: #1E1408; border-color: #3A2810; }
+body.dark-mode input, body.dark-mode select, body.dark-mode textarea {
+  background: #1E1408; border-color: #3A2810; color: var(--ink);
+}
+body.dark-mode tr:nth-child(even) td { background: rgba(255,200,100,0.04); }
+body.dark-mode .flashcard-front, body.dark-mode .flashcard-back {
+  background: #1E1408; border-color: #3A2810;
+}
+body.dark-mode .modal { background: #1E1408; }

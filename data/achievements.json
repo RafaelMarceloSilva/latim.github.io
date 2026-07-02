@@ -1,0 +1,281 @@
+{
+  "achievements": [
+    {
+      "id": "first_word",
+      "title": "Prima Verba",
+      "subtitle": "Primeiras Palavras",
+      "desc": "Aprenda sua primeira palavra em latim",
+      "icon": "📜",
+      "xp": 10,
+      "condition": {
+        "type": "words_learned",
+        "value": 1
+      },
+      "title_unlocked": "Aprendiz de Latim"
+    },
+    {
+      "id": "ten_words",
+      "title": "Vocabularium Initium",
+      "subtitle": "Início do Vocabulário",
+      "desc": "Aprenda 10 palavras em latim",
+      "icon": "📚",
+      "xp": 25,
+      "condition": {
+        "type": "words_learned",
+        "value": 10
+      },
+      "title_unlocked": "Estudante Romano"
+    },
+    {
+      "id": "fifty_words",
+      "title": "Quinquaginta Verba",
+      "subtitle": "Cinquenta Palavras",
+      "desc": "Aprenda 50 palavras em latim",
+      "icon": "🏛️",
+      "xp": 100,
+      "condition": {
+        "type": "words_learned",
+        "value": 50
+      },
+      "title_unlocked": "Recruta Romano"
+    },
+    {
+      "id": "hundred_words",
+      "title": "Centum Verba",
+      "subtitle": "Cem Palavras",
+      "desc": "Aprenda 100 palavras em latim",
+      "icon": "⚔️",
+      "xp": 200,
+      "condition": {
+        "type": "words_learned",
+        "value": 100
+      },
+      "title_unlocked": "Legionário"
+    },
+    {
+      "id": "first_lesson",
+      "title": "Discipulus Novus",
+      "subtitle": "Novo Aluno",
+      "desc": "Complete sua primeira lição",
+      "icon": "🎓",
+      "xp": 20,
+      "condition": {
+        "type": "lessons_done",
+        "value": 1
+      }
+    },
+    {
+      "id": "level1_done",
+      "title": "Alphabetum Perfectum",
+      "subtitle": "Alfabeto Perfeito",
+      "desc": "Complete o Nível 1: Alfabeto",
+      "icon": "🔤",
+      "xp": 50,
+      "condition": {
+        "type": "level_done",
+        "value": 1
+      },
+      "title_unlocked": "Mestre do Alfabeto"
+    },
+    {
+      "id": "level2_done",
+      "title": "Vocabulum Doctus",
+      "subtitle": "Douto em Vocabulário",
+      "desc": "Complete o Nível 2: Vocabulário",
+      "icon": "📖",
+      "xp": 100,
+      "condition": {
+        "type": "level_done",
+        "value": 2
+      },
+      "title_unlocked": "Decurião"
+    },
+    {
+      "id": "level5_done",
+      "title": "Casus Perfecti",
+      "subtitle": "Casos Perfeitos",
+      "desc": "Complete o Nível 5: Os Casos",
+      "icon": "⚖️",
+      "xp": 200,
+      "condition": {
+        "type": "level_done",
+        "value": 5
+      },
+      "title_unlocked": "Centurião"
+    },
+    {
+      "id": "level7_done",
+      "title": "Verborum Magister",
+      "subtitle": "Mestre dos Verbos",
+      "desc": "Complete o Nível 7: Os Verbos",
+      "icon": "⚡",
+      "xp": 300,
+      "condition": {
+        "type": "level_done",
+        "value": 7
+      },
+      "title_unlocked": "Senador"
+    },
+    {
+      "id": "all_levels",
+      "title": "Imperator Latinus",
+      "subtitle": "Imperador do Latim",
+      "desc": "Complete todos os 8 níveis",
+      "icon": "👑",
+      "xp": 1000,
+      "condition": {
+        "type": "level_done",
+        "value": 8
+      },
+      "title_unlocked": "Imperador"
+    },
+    {
+      "id": "streak_3",
+      "title": "Tres Dies",
+      "subtitle": "Três Dias",
+      "desc": "Estude por 3 dias seguidos",
+      "icon": "🔥",
+      "xp": 30,
+      "condition": {
+        "type": "streak",
+        "value": 3
+      }
+    },
+    {
+      "id": "streak_7",
+      "title": "Hebdomada",
+      "subtitle": "Uma Semana",
+      "desc": "Estude por 7 dias seguidos",
+      "icon": "🌟",
+      "xp": 70,
+      "condition": {
+        "type": "streak",
+        "value": 7
+      }
+    },
+    {
+      "id": "streak_30",
+      "title": "Mensis Studii",
+      "subtitle": "Um Mês de Estudo",
+      "desc": "Estude por 30 dias seguidos",
+      "icon": "🏆",
+      "xp": 300,
+      "condition": {
+        "type": "streak",
+        "value": 30
+      },
+      "title_unlocked": "Cônsul"
+    },
+    {
+      "id": "first_dict",
+      "title": "Lexicon Apertum",
+      "subtitle": "Dicionário Aberto",
+      "desc": "Pesquise sua primeira palavra no dicionário",
+      "icon": "🔍",
+      "xp": 10,
+      "condition": {
+        "type": "dict_searches",
+        "value": 1
+      }
+    },
+    {
+      "id": "dict_100",
+      "title": "Lexicographus",
+      "subtitle": "Lexicógrafo",
+      "desc": "Pesquise 100 palavras no dicionário",
+      "icon": "📰",
+      "xp": 100,
+      "condition": {
+        "type": "dict_searches",
+        "value": 100
+      }
+    },
+    {
+      "id": "first_flash",
+      "title": "Tabula Prima",
+      "subtitle": "Primeira Ficha",
+      "desc": "Complete sua primeira sessão de flashcards",
+      "icon": "🃏",
+      "xp": 20,
+      "condition": {
+        "type": "flash_sessions",
+        "value": 1
+      }
+    },
+    {
+      "id": "flash_100",
+      "title": "Cartas Veteranus",
+      "subtitle": "Veterano dos Flashcards",
+      "desc": "Revise 100 flashcards",
+      "icon": "🎴",
+      "xp": 150,
+      "condition": {
+        "type": "flash_cards",
+        "value": 100
+      }
+    },
+    {
+      "id": "first_story",
+      "title": "Fabula Prima",
+      "subtitle": "Primeira Fábula",
+      "desc": "Leia sua primeira história em latim",
+      "icon": "📜",
+      "xp": 50,
+      "condition": {
+        "type": "stories_read",
+        "value": 1
+      },
+      "title_unlocked": "Leitor Romano"
+    },
+    {
+      "id": "all_stories",
+      "title": "Bibliothecarius",
+      "subtitle": "Bibliotecário",
+      "desc": "Leia todas as histórias disponíveis",
+      "icon": "📚",
+      "xp": 200,
+      "condition": {
+        "type": "stories_read",
+        "value": 10
+      }
+    },
+    {
+      "id": "perfect_exercise",
+      "title": "Perfectio",
+      "subtitle": "Perfeição",
+      "desc": "Complete um exercício com 100% de acerto",
+      "icon": "✨",
+      "xp": 50,
+      "condition": {
+        "type": "perfect_score",
+        "value": 1
+      }
+    },
+    {
+      "id": "xp_1000",
+      "title": "Discipulus Probus",
+      "subtitle": "Aluno Dedicado",
+      "desc": "Acumule 1000 XP",
+      "icon": "⭐",
+      "xp": 0,
+      "condition": {
+        "type": "total_xp",
+        "value": 1000
+      },
+      "title_unlocked": "Optio"
+    },
+    {
+      "id": "xp_5000",
+      "title": "Veteranus",
+      "subtitle": "Veterano",
+      "desc": "Acumule 5000 XP",
+      "icon": "🌠",
+      "xp": 0,
+      "condition": {
+        "type": "total_xp",
+        "value": 5000
+      },
+      "title_unlocked": "Veterano"
+    }
+  ]
+}

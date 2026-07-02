@@ -1,0 +1,474 @@
+{
+  "groups": [
+    {
+      "latin": "aqua",
+      "meaning": "água",
+      "derivatives": [
+        {
+          "pt": "aquático",
+          "meaning": "relativo à água"
+        },
+        {
+          "pt": "aquário",
+          "meaning": "tanque com água e vida marinha"
+        },
+        {
+          "pt": "aqueduto",
+          "meaning": "canal artificial que conduz água"
+        },
+        {
+          "pt": "aquicultura",
+          "meaning": "criação de organismos aquáticos"
+        },
+        {
+          "pt": "aquaplanagem",
+          "meaning": "deslizamento sobre água"
+        }
+      ]
+    },
+    {
+      "latin": "terra",
+      "meaning": "terra, solo",
+      "derivatives": [
+        {
+          "pt": "terrestre",
+          "meaning": "relativo à Terra ou ao solo"
+        },
+        {
+          "pt": "território",
+          "meaning": "extensão de terra"
+        },
+        {
+          "pt": "subterrâneo",
+          "meaning": "abaixo da terra"
+        },
+        {
+          "pt": "Mediterrâneo",
+          "meaning": "mar no meio das terras (medius+terra)"
+        },
+        {
+          "pt": "enterrar",
+          "meaning": "colocar na terra"
+        },
+        {
+          "pt": "terreno",
+          "meaning": "porção de terra"
+        }
+      ]
+    },
+    {
+      "latin": "luna",
+      "meaning": "lua",
+      "derivatives": [
+        {
+          "pt": "lunar",
+          "meaning": "relativo à Lua"
+        },
+        {
+          "pt": "luar",
+          "meaning": "luz da Lua"
+        },
+        {
+          "pt": "lunático",
+          "meaning": "afetado pelas fases da Lua (superstição antiga)"
+        },
+        {
+          "pt": "luneta",
+          "meaning": "telescópio pequeno"
+        }
+      ]
+    },
+    {
+      "latin": "sol",
+      "meaning": "sol",
+      "derivatives": [
+        {
+          "pt": "solar",
+          "meaning": "relativo ao Sol"
+        },
+        {
+          "pt": "solstício",
+          "meaning": "momento em que o sol atinge o extremo (sol+sistere, 'parar')"
+        },
+        {
+          "pt": "insolação",
+          "meaning": "exposição excessiva ao sol"
+        },
+        {
+          "pt": "girassol",
+          "meaning": "planta que gira em direção ao sol"
+        }
+      ]
+    },
+    {
+      "latin": "amicus",
+      "meaning": "amigo",
+      "derivatives": [
+        {
+          "pt": "amigo",
+          "meaning": "pessoa querida"
+        },
+        {
+          "pt": "amizade",
+          "meaning": "relação de afeto"
+        },
+        {
+          "pt": "amigável",
+          "meaning": "simpático, cordial"
+        },
+        {
+          "pt": "inimigo",
+          "meaning": "não-amigo (in-amicus)"
+        }
+      ]
+    },
+    {
+      "latin": "mater",
+      "meaning": "mãe",
+      "derivatives": [
+        {
+          "pt": "maternal",
+          "meaning": "relativo à mãe"
+        },
+        {
+          "pt": "maternidade",
+          "meaning": "condição de mãe"
+        },
+        {
+          "pt": "matriarca",
+          "meaning": "chefe feminina da família"
+        },
+        {
+          "pt": "matéria",
+          "meaning": "substância (a 'mãe' de tudo)"
+        },
+        {
+          "pt": "matriz",
+          "meaning": "molde original, útero"
+        },
+        {
+          "pt": "metrópole",
+          "meaning": "cidade-mãe (via grego mētropolis)"
+        }
+      ]
+    },
+    {
+      "latin": "pater",
+      "meaning": "pai",
+      "derivatives": [
+        {
+          "pt": "paternal",
+          "meaning": "relativo ao pai"
+        },
+        {
+          "pt": "pátria",
+          "meaning": "terra do pai"
+        },
+        {
+          "pt": "patriarca",
+          "meaning": "chefe masculino da família"
+        },
+        {
+          "pt": "patrício",
+          "meaning": "de família nobre romana"
+        },
+        {
+          "pt": "patrono",
+          "meaning": "protetor, defensor"
+        },
+        {
+          "pt": "expatriado",
+          "meaning": "fora da pátria"
+        }
+      ]
+    },
+    {
+      "latin": "rex/regis",
+      "meaning": "rei",
+      "derivatives": [
+        {
+          "pt": "real",
+          "meaning": "relativo ao rei (< regalis)"
+        },
+        {
+          "pt": "regente",
+          "meaning": "quem governa"
+        },
+        {
+          "pt": "regime",
+          "meaning": "sistema de governo"
+        },
+        {
+          "pt": "regular",
+          "meaning": "conforme a regra (< regula)"
+        },
+        {
+          "pt": "regra",
+          "meaning": "norma (< regula)"
+        },
+        {
+          "pt": "reger",
+          "meaning": "governar, conduzir"
+        }
+      ]
+    },
+    {
+      "latin": "uia",
+      "meaning": "caminho, estrada",
+      "derivatives": [
+        {
+          "pt": "viajar",
+          "meaning": "percorrer um caminho"
+        },
+        {
+          "pt": "viagem",
+          "meaning": "percurso"
+        },
+        {
+          "pt": "viário",
+          "meaning": "relativo a estradas"
+        },
+        {
+          "pt": "óbvio",
+          "meaning": "que está no caminho (ob+via)"
+        },
+        {
+          "pt": "trivial",
+          "meaning": "do cruzamento de três vias (trivium), comum"
+        },
+        {
+          "pt": "desvio",
+          "meaning": "saída do caminho"
+        }
+      ]
+    },
+    {
+      "latin": "liber",
+      "meaning": "livro",
+      "derivatives": [
+        {
+          "pt": "livro",
+          "meaning": "obra escrita (< medieval *liber)"
+        },
+        {
+          "pt": "livreiro",
+          "meaning": "vendedor de livros"
+        },
+        {
+          "pt": "libelo",
+          "meaning": "pequeno escrito difamatório"
+        },
+        {
+          "pt": "biblioteca",
+          "meaning": "depósito de livros (via grego)"
+        }
+      ]
+    },
+    {
+      "latin": "lego",
+      "meaning": "ler, colher",
+      "derivatives": [
+        {
+          "pt": "leitura",
+          "meaning": "ato de ler"
+        },
+        {
+          "pt": "legível",
+          "meaning": "que pode ser lido"
+        },
+        {
+          "pt": "coleção",
+          "meaning": "conjunto reunido (< colligere)"
+        },
+        {
+          "pt": "inteligência",
+          "meaning": "capacidade de escolher entre ideias (inter+legere)"
+        },
+        {
+          "pt": "eleição",
+          "meaning": "escolha (< eligere)"
+        },
+        {
+          "pt": "legenda",
+          "meaning": "o que deve ser lido"
+        }
+      ]
+    },
+    {
+      "latin": "scribo",
+      "meaning": "escrever",
+      "derivatives": [
+        {
+          "pt": "escrever",
+          "meaning": "registrar por escrito"
+        },
+        {
+          "pt": "escritura",
+          "meaning": "documento escrito"
+        },
+        {
+          "pt": "descrição",
+          "meaning": "escrita detalhada"
+        },
+        {
+          "pt": "inscrição",
+          "meaning": "texto gravado em pedra ou metal"
+        },
+        {
+          "pt": "manuscrito",
+          "meaning": "escrito à mão (manus+scriptum)"
+        },
+        {
+          "pt": "prescrição",
+          "meaning": "ordem médica escrita"
+        }
+      ]
+    },
+    {
+      "latin": "uideo",
+      "meaning": "ver",
+      "derivatives": [
+        {
+          "pt": "visão",
+          "meaning": "capacidade de ver ou ideia"
+        },
+        {
+          "pt": "visual",
+          "meaning": "relativo à visão"
+        },
+        {
+          "pt": "vídeo",
+          "meaning": "imagem em movimento"
+        },
+        {
+          "pt": "evidente",
+          "meaning": "que se vê claramente (e+videre)"
+        },
+        {
+          "pt": "providência",
+          "meaning": "ver com antecedência (pro+videre)"
+        },
+        {
+          "pt": "televisão",
+          "meaning": "ver à distância (tele+visão)"
+        }
+      ]
+    },
+    {
+      "latin": "audio",
+      "meaning": "ouvir",
+      "derivatives": [
+        {
+          "pt": "audição",
+          "meaning": "capacidade de ouvir"
+        },
+        {
+          "pt": "auditório",
+          "meaning": "sala onde se ouve"
+        },
+        {
+          "pt": "audível",
+          "meaning": "que pode ser ouvido"
+        },
+        {
+          "pt": "audiovisual",
+          "meaning": "relativo a som e imagem"
+        },
+        {
+          "pt": "obediente",
+          "meaning": "que ouve e cumpre (ob+audire)"
+        }
+      ]
+    },
+    {
+      "latin": "facio",
+      "meaning": "fazer",
+      "derivatives": [
+        {
+          "pt": "fato",
+          "meaning": "algo feito, acontecimento"
+        },
+        {
+          "pt": "fatura",
+          "meaning": "documento do que foi feito"
+        },
+        {
+          "pt": "fácil",
+          "meaning": "que pode ser feito (< facilis)"
+        },
+        {
+          "pt": "faculdade",
+          "meaning": "capacidade de fazer"
+        },
+        {
+          "pt": "manufatura",
+          "meaning": "feito à mão (manus+factura)"
+        },
+        {
+          "pt": "satisfazer",
+          "meaning": "fazer o suficiente (satis+facere)"
+        }
+      ]
+    },
+    {
+      "latin": "magnus",
+      "meaning": "grande",
+      "derivatives": [
+        {
+          "pt": "magno",
+          "meaning": "grande (arcaico)"
+        },
+        {
+          "pt": "magnitude",
+          "meaning": "grandeza"
+        },
+        {
+          "pt": "magnífico",
+          "meaning": "que produz coisas grandes"
+        },
+        {
+          "pt": "magnânimo",
+          "meaning": "de grande alma (magnus+animus)"
+        },
+        {
+          "pt": "máximo",
+          "meaning": "o maior"
+        },
+        {
+          "pt": "magnata",
+          "meaning": "pessoa de grande poder"
+        },
+        {
+          "pt": "maestro",
+          "meaning": "o grande (via italiano)"
+        }
+      ]
+    },
+    {
+      "latin": "domus",
+      "meaning": "casa",
+      "derivatives": [
+        {
+          "pt": "doméstico",
+          "meaning": "da casa"
+        },
+        {
+          "pt": "domicílio",
+          "meaning": "lugar onde se mora"
+        },
+        {
+          "pt": "dominó",
+          "meaning": "peça de jogo (possivelmente)"
+        },
+        {
+          "pt": "condomínio",
+          "meaning": "propriedade comum (com+dominium)"
+        },
+        {
+          "pt": "dominar",
+          "meaning": "ser senhor de (< dominus, senhor da casa)"
+        }
+      ]
+    }
+  ]
+}

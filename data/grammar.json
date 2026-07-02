@@ -1,0 +1,498 @@
+{
+  "declensions": {
+    "1": {
+      "name": "Primeira Declinação",
+      "gen_sg": "-ae",
+      "gender": "fem. (exc.: nauta, poeta m.)",
+      "paradigm": "puella, puellae",
+      "sg": {
+        "nom": "puella",
+        "voc": "puella",
+        "acc": "puellam",
+        "gen": "puellae",
+        "dat": "puellae",
+        "abl": "puellā"
+      },
+      "pl": {
+        "nom": "puellae",
+        "voc": "puellae",
+        "acc": "puellas",
+        "gen": "puellarum",
+        "dat": "puellis",
+        "abl": "puellis"
+      }
+    },
+    "2m": {
+      "name": "Segunda Declinação (masc.)",
+      "gen_sg": "-i",
+      "gender": "masc.",
+      "paradigm": "puer, pueri",
+      "sg": {
+        "nom": "puer",
+        "voc": "puer",
+        "acc": "puerum",
+        "gen": "pueri",
+        "dat": "puero",
+        "abl": "puero"
+      },
+      "pl": {
+        "nom": "pueri",
+        "voc": "pueri",
+        "acc": "pueros",
+        "gen": "puerorum",
+        "dat": "pueris",
+        "abl": "pueris"
+      }
+    },
+    "2us": {
+      "name": "Segunda Declinação (-us)",
+      "gen_sg": "-i",
+      "gender": "masc.",
+      "paradigm": "amicus, amici",
+      "sg": {
+        "nom": "amicus",
+        "voc": "amice",
+        "acc": "amicum",
+        "gen": "amici",
+        "dat": "amico",
+        "abl": "amico"
+      },
+      "pl": {
+        "nom": "amici",
+        "voc": "amici",
+        "acc": "amicos",
+        "gen": "amicorum",
+        "dat": "amicis",
+        "abl": "amicis"
+      }
+    },
+    "2n": {
+      "name": "Segunda Declinação (neutro)",
+      "gen_sg": "-i",
+      "gender": "neutro",
+      "paradigm": "verbum, verbi",
+      "sg": {
+        "nom": "verbum",
+        "voc": "verbum",
+        "acc": "verbum",
+        "gen": "verbi",
+        "dat": "verbo",
+        "abl": "verbo"
+      },
+      "pl": {
+        "nom": "verba",
+        "voc": "verba",
+        "acc": "verba",
+        "gen": "verborum",
+        "dat": "verbis",
+        "abl": "verbis"
+      }
+    },
+    "3c": {
+      "name": "Terceira Declinação (consoante)",
+      "gen_sg": "-is",
+      "gender": "vários",
+      "paradigm": "rex, regis",
+      "sg": {
+        "nom": "rex",
+        "voc": "rex",
+        "acc": "regem",
+        "gen": "regis",
+        "dat": "regi",
+        "abl": "rege"
+      },
+      "pl": {
+        "nom": "reges",
+        "voc": "reges",
+        "acc": "reges",
+        "gen": "regum",
+        "dat": "regibus",
+        "abl": "regibus"
+      }
+    },
+    "3i": {
+      "name": "Terceira Declinação (tema em -i)",
+      "gen_sg": "-is",
+      "gender": "vários",
+      "paradigm": "ciuis, ciuis",
+      "sg": {
+        "nom": "ciuis",
+        "voc": "ciuis",
+        "acc": "ciuem",
+        "gen": "ciuis",
+        "dat": "ciui",
+        "abl": "ciue"
+      },
+      "pl": {
+        "nom": "ciues",
+        "voc": "ciues",
+        "acc": "ciues",
+        "gen": "ciuium",
+        "dat": "ciuibus",
+        "abl": "ciuibus"
+      }
+    },
+    "4": {
+      "name": "Quarta Declinação",
+      "gen_sg": "-us",
+      "gender": "masc./neutro",
+      "paradigm": "domus, domus",
+      "sg": {
+        "nom": "domus",
+        "voc": "domus",
+        "acc": "domum",
+        "gen": "domus",
+        "dat": "domui",
+        "abl": "domo"
+      },
+      "pl": {
+        "nom": "domus",
+        "voc": "domus",
+        "acc": "domos",
+        "gen": "domuum",
+        "dat": "domibus",
+        "abl": "domibus"
+      }
+    },
+    "5": {
+      "name": "Quinta Declinação",
+      "gen_sg": "-ei",
+      "gender": "fem. (exc.: dies m.)",
+      "paradigm": "res, rei",
+      "sg": {
+        "nom": "res",
+        "voc": "res",
+        "acc": "rem",
+        "gen": "rei",
+        "dat": "rei",
+        "abl": "re"
+      },
+      "pl": {
+        "nom": "res",
+        "voc": "res",
+        "acc": "res",
+        "gen": "rerum",
+        "dat": "rebus",
+        "abl": "rebus"
+      }
+    }
+  },
+  "conjugations": {
+    "sum": {
+      "name": "Verbo SUM (ser/estar) — IRREGULAR",
+      "infinitive": "esse",
+      "present": {
+        "sg": {
+          "p1": "sum",
+          "p2": "es",
+          "p3": "est"
+        },
+        "pl": {
+          "p1": "sumus",
+          "p2": "estis",
+          "p3": "sunt"
+        }
+      },
+      "imperfect": {
+        "sg": {
+          "p1": "eram",
+          "p2": "eras",
+          "p3": "erat"
+        },
+        "pl": {
+          "p1": "eramus",
+          "p2": "eratis",
+          "p3": "erant"
+        }
+      },
+      "future": {
+        "sg": {
+          "p1": "ero",
+          "p2": "eris",
+          "p3": "erit"
+        },
+        "pl": {
+          "p1": "erimus",
+          "p2": "eritis",
+          "p3": "erunt"
+        }
+      },
+      "perfect": {
+        "sg": {
+          "p1": "fui",
+          "p2": "fuisti",
+          "p3": "fuit"
+        },
+        "pl": {
+          "p1": "fuimus",
+          "p2": "fuistis",
+          "p3": "fuerunt"
+        }
+      }
+    },
+    "1": {
+      "name": "Primeira Conjugação",
+      "marker": "-are",
+      "stem_rule": "radical = infinitivo - are",
+      "example": "amare (amar)",
+      "stem": "am-",
+      "present": {
+        "sg": {
+          "p1": "-o",
+          "p2": "-as",
+          "p3": "-at"
+        },
+        "pl": {
+          "p1": "-amus",
+          "p2": "-atis",
+          "p3": "-ant"
+        }
+      },
+      "imperfect": {
+        "sg": {
+          "p1": "-abam",
+          "p2": "-abas",
+          "p3": "-abat"
+        },
+        "pl": {
+          "p1": "-abamus",
+          "p2": "-abatis",
+          "p3": "-abant"
+        }
+      },
+      "future": {
+        "sg": {
+          "p1": "-abo",
+          "p2": "-abis",
+          "p3": "-abit"
+        },
+        "pl": {
+          "p1": "-abimus",
+          "p2": "-abitis",
+          "p3": "-abunt"
+        }
+      },
+      "perfect": {
+        "sg": {
+          "p1": "-aui",
+          "p2": "-auisti",
+          "p3": "-auit"
+        },
+        "pl": {
+          "p1": "-auimus",
+          "p2": "-auistis",
+          "p3": "-auerunt"
+        }
+      }
+    },
+    "2": {
+      "name": "Segunda Conjugação",
+      "marker": "-ere (longo)",
+      "stem_rule": "radical = infinitivo - ēre",
+      "example": "monere (advertir)",
+      "stem": "mon-",
+      "present": {
+        "sg": {
+          "p1": "-eo",
+          "p2": "-es",
+          "p3": "-et"
+        },
+        "pl": {
+          "p1": "-emus",
+          "p2": "-etis",
+          "p3": "-ent"
+        }
+      },
+      "imperfect": {
+        "sg": {
+          "p1": "-ebam",
+          "p2": "-ebas",
+          "p3": "-ebat"
+        },
+        "pl": {
+          "p1": "-ebamus",
+          "p2": "-ebatis",
+          "p3": "-ebant"
+        }
+      },
+      "future": {
+        "sg": {
+          "p1": "-ebo",
+          "p2": "-ebis",
+          "p3": "-ebit"
+        },
+        "pl": {
+          "p1": "-ebimus",
+          "p2": "-ebitis",
+          "p3": "-ebunt"
+        }
+      },
+      "perfect": {
+        "sg": {
+          "p1": "-ui",
+          "p2": "-uisti",
+          "p3": "-uit"
+        },
+        "pl": {
+          "p1": "-uimus",
+          "p2": "-uistis",
+          "p3": "-uerunt"
+        }
+      }
+    },
+    "3": {
+      "name": "Terceira Conjugação",
+      "marker": "-ere (breve)",
+      "stem_rule": "radical = raiz verbal",
+      "example": "legere (ler)",
+      "stem": "leg-",
+      "present": {
+        "sg": {
+          "p1": "-o",
+          "p2": "-is",
+          "p3": "-it"
+        },
+        "pl": {
+          "p1": "-imus",
+          "p2": "-itis",
+          "p3": "-unt"
+        }
+      },
+      "imperfect": {
+        "sg": {
+          "p1": "-ebam",
+          "p2": "-ebas",
+          "p3": "-ebat"
+        },
+        "pl": {
+          "p1": "-ebamus",
+          "p2": "-ebatis",
+          "p3": "-ebant"
+        }
+      },
+      "future": {
+        "sg": {
+          "p1": "-am",
+          "p2": "-es",
+          "p3": "-et"
+        },
+        "pl": {
+          "p1": "-emus",
+          "p2": "-etis",
+          "p3": "-ent"
+        }
+      },
+      "perfect": {
+        "sg": {
+          "p1": "-i",
+          "p2": "-isti",
+          "p3": "-it"
+        },
+        "pl": {
+          "p1": "-imus",
+          "p2": "-istis",
+          "p3": "-erunt"
+        }
+      }
+    },
+    "4": {
+      "name": "Quarta Conjugação",
+      "marker": "-ire",
+      "stem_rule": "radical = infinitivo - ire",
+      "example": "audire (ouvir)",
+      "stem": "aud-",
+      "present": {
+        "sg": {
+          "p1": "-io",
+          "p2": "-is",
+          "p3": "-it"
+        },
+        "pl": {
+          "p1": "-imus",
+          "p2": "-itis",
+          "p3": "-iunt"
+        }
+      },
+      "imperfect": {
+        "sg": {
+          "p1": "-iebam",
+          "p2": "-iebas",
+          "p3": "-iebat"
+        },
+        "pl": {
+          "p1": "-iebamus",
+          "p2": "-iebatis",
+          "p3": "-iebant"
+        }
+      },
+      "future": {
+        "sg": {
+          "p1": "-iam",
+          "p2": "-ies",
+          "p3": "-iet"
+        },
+        "pl": {
+          "p1": "-iemus",
+          "p2": "-ietis",
+          "p3": "-ient"
+        }
+      },
+      "perfect": {
+        "sg": {
+          "p1": "-iui",
+          "p2": "-iuisti",
+          "p3": "-iuit"
+        },
+        "pl": {
+          "p1": "-iuimus",
+          "p2": "-iuistis",
+          "p3": "-iuerunt"
+        }
+      }
+    }
+  },
+  "cases": {
+    "nominativo": {
+      "latin": "Nominativus",
+      "function": "Sujeito da oração",
+      "preposition": null,
+      "question": "Quem? O quê? (faz a ação)",
+      "color": "#e74c3c"
+    },
+    "vocativo": {
+      "latin": "Vocativus",
+      "function": "Chamamento, invocação",
+      "preposition": null,
+      "question": "Ó... ! Ei...!",
+      "color": "#9b59b6"
+    },
+    "acusativo": {
+      "latin": "Accusativus",
+      "function": "Objeto direto; destino (com prep.)",
+      "preposition": "ad, in, per, ante...",
+      "question": "Quem? O quê? (sofre a ação)",
+      "color": "#3498db"
+    },
+    "genitivo": {
+      "latin": "Genitivus",
+      "function": "Posse, relação",
+      "preposition": null,
+      "question": "De quem? De quê?",
+      "color": "#27ae60"
+    },
+    "dativo": {
+      "latin": "Dativus",
+      "function": "Objeto indireto, beneficiário",
+      "preposition": null,
+      "question": "Para quem? A quem?",
+      "color": "#f39c12"
+    },
+    "ablativo": {
+      "latin": "Ablativus",
+      "function": "Meio, companhia, lugar, separação",
+      "preposition": "in, cum, de, ex, ab, sine...",
+      "question": "Com quem? Por quê? Onde?",
+      "color": "#1abc9c"
+    }
+  }
+}

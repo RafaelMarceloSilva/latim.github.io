@@ -1,0 +1,296 @@
+{
+  "exercises": [
+    {
+      "id": "ex001",
+      "type": "multiple_choice",
+      "level": 2,
+      "category": "vocabulário",
+      "xp": 5,
+      "question": "O que significa 'aqua' em latim?",
+      "options": [
+        "fogo",
+        "água",
+        "terra",
+        "ar"
+      ],
+      "correct": 1,
+      "explanation": "'Aqua' é a palavra latina para 'água'. Originou palavras como 'aquário', 'aquático' e 'aqueduto'.",
+      "word_id": "v004"
+    },
+    {
+      "id": "ex002",
+      "type": "multiple_choice",
+      "level": 2,
+      "category": "vocabulário",
+      "xp": 5,
+      "question": "Qual é a tradução de 'puella'?",
+      "options": [
+        "homem",
+        "criança",
+        "menina",
+        "menino"
+      ],
+      "correct": 2,
+      "explanation": "'Puella, puellae' é o substantivo latino para 'menina'.",
+      "word_id": "v003"
+    },
+    {
+      "id": "ex003",
+      "type": "multiple_choice",
+      "level": 2,
+      "category": "vocabulário",
+      "xp": 5,
+      "question": "O que significa 'magnus'?",
+      "options": [
+        "pequeno",
+        "grande",
+        "longo",
+        "bonito"
+      ],
+      "correct": 1,
+      "explanation": "'Magnus, magna, magnum' significa 'grande'. Originou palavras como 'magnitude' e 'magnífico'.",
+      "word_id": "v040"
+    },
+    {
+      "id": "ex004",
+      "type": "multiple_choice",
+      "level": 2,
+      "category": "vocabulário",
+      "xp": 5,
+      "question": "Como se diz 'adeus' em latim?",
+      "options": [
+        "salve",
+        "ave",
+        "vale",
+        "gratias"
+      ],
+      "correct": 2,
+      "explanation": "'Vale!' é a despedida latina. É o imperativo de 'valere' (estar bem, ter saúde).",
+      "word_id": "v002"
+    },
+    {
+      "id": "ex005",
+      "type": "multiple_choice",
+      "level": 2,
+      "category": "vocabulário",
+      "xp": 5,
+      "question": "Qual a tradução de 'amicus'?",
+      "options": [
+        "inimigo",
+        "amigo",
+        "professor",
+        "aluno"
+      ],
+      "correct": 1,
+      "explanation": "'Amicus, amici' (m.) = amigo. De 'amare', amar. Originou 'amigo', 'amizade', 'amigável'.",
+      "word_id": "v018"
+    },
+    {
+      "id": "ex010",
+      "type": "translate_la_pt",
+      "level": 2,
+      "category": "frases",
+      "xp": 10,
+      "sentence_la": "Puella aquam portat.",
+      "correct": "A menina carrega água.",
+      "hint": "puella = menina | aquam = água (acusativo) | portat = carrega",
+      "words": [
+        "v003",
+        "v004",
+        "v055"
+      ]
+    },
+    {
+      "id": "ex011",
+      "type": "translate_la_pt",
+      "level": 2,
+      "category": "frases",
+      "xp": 10,
+      "sentence_la": "Puer librum legit.",
+      "correct": "O menino lê o livro.",
+      "hint": "puer = menino | librum = livro (acusativo) | legit = lê",
+      "words": [
+        "v017",
+        "v022",
+        "v061"
+      ]
+    },
+    {
+      "id": "ex012",
+      "type": "translate_la_pt",
+      "level": 2,
+      "category": "frases",
+      "xp": 10,
+      "sentence_la": "Mater filium amat.",
+      "correct": "A mãe ama o filho.",
+      "hint": "mater = mãe | filium = filho (acusativo) | amat = ama",
+      "words": [
+        "v028",
+        "v020",
+        "v054"
+      ]
+    },
+    {
+      "id": "ex013",
+      "type": "translate_la_pt",
+      "level": 4,
+      "category": "frases",
+      "xp": 15,
+      "sentence_la": "Magister discipulos docet.",
+      "correct": "O mestre ensina os alunos.",
+      "hint": "magister = mestre | discipulos = alunos (acusativo plural) | docet = ensina",
+      "words": [
+        "v019",
+        "v021"
+      ]
+    },
+    {
+      "id": "ex020",
+      "type": "fill_blank",
+      "level": 2,
+      "category": "gramática",
+      "xp": 10,
+      "sentence_la": "Puer ___ in horto est.",
+      "display_pt": "O menino bom está no jardim.",
+      "correct": "bonus",
+      "options": [
+        "bonus",
+        "bona",
+        "bonum",
+        "boni"
+      ],
+      "explanation": "'Puer' é masculino (2ª declinação), então o adjetivo deve ser 'bonus' (masculino nominativo)."
+    },
+    {
+      "id": "ex021",
+      "type": "fill_blank",
+      "level": 2,
+      "category": "gramática",
+      "xp": 10,
+      "sentence_la": "Puella ___ est.",
+      "display_pt": "A menina é boa.",
+      "correct": "bona",
+      "options": [
+        "bonus",
+        "bona",
+        "bonum",
+        "bonae"
+      ],
+      "explanation": "'Puella' é feminino (1ª declinação), então o adjetivo deve ser 'bona' (feminino nominativo)."
+    },
+    {
+      "id": "ex030",
+      "type": "multiple_choice",
+      "level": 3,
+      "category": "números",
+      "xp": 5,
+      "question": "Qual número romano corresponde a 'quinque'?",
+      "options": [
+        "III",
+        "IV",
+        "V",
+        "VI"
+      ],
+      "correct": 2,
+      "explanation": "'Quinque' = 5 = V em algarismos romanos.",
+      "word_id": "v074"
+    },
+    {
+      "id": "ex031",
+      "type": "multiple_choice",
+      "level": 3,
+      "category": "números",
+      "xp": 5,
+      "question": "O que significa o numeral 'decem'?",
+      "options": [
+        "doze",
+        "dez",
+        "treze",
+        "cem"
+      ],
+      "correct": 1,
+      "explanation": "'Decem' = 10 = X em romanos. Originou 'dezembro', 'década', 'décimo'.",
+      "word_id": "v079"
+    },
+    {
+      "id": "ex032",
+      "type": "multiple_choice",
+      "level": 3,
+      "category": "números",
+      "xp": 5,
+      "question": "Quanto vale MMXXVI em números arábicos?",
+      "options": [
+        "1026",
+        "2026",
+        "2126",
+        "2006"
+      ],
+      "correct": 1,
+      "explanation": "M=1000, M=1000, X=10, X=10, V=5, I=1. Total: 2000+20+5+1 = 2026."
+    },
+    {
+      "id": "ex040",
+      "type": "multiple_choice",
+      "level": 5,
+      "category": "gramática",
+      "xp": 15,
+      "question": "Em 'Mater filium amat', qual é a função de 'filium'?",
+      "options": [
+        "Sujeito (nominativo)",
+        "Objeto direto (acusativo)",
+        "Posse (genitivo)",
+        "Objeto indireto (dativo)"
+      ],
+      "correct": 1,
+      "explanation": "'Filium' é o acusativo de 'filius'. Está recebendo a ação de 'amat': é o filho QUE É AMADO."
+    },
+    {
+      "id": "ex041",
+      "type": "multiple_choice",
+      "level": 5,
+      "category": "gramática",
+      "xp": 15,
+      "question": "Qual caso indica POSSE em latim (equivale ao 'de' português)?",
+      "options": [
+        "Nominativo",
+        "Acusativo",
+        "Genitivo",
+        "Ablativo"
+      ],
+      "correct": 2,
+      "explanation": "O Genitivo indica posse: 'liber puellae' = 'o livro da menina'. A terminação -ae é genitivo da 1ª declinação."
+    },
+    {
+      "id": "ex050",
+      "type": "multiple_choice",
+      "level": 7,
+      "category": "verbos",
+      "xp": 15,
+      "question": "Qual é a 3ª pessoa do plural do presente de 'amare'?",
+      "options": [
+        "amat",
+        "amamus",
+        "amant",
+        "amatis"
+      ],
+      "correct": 2,
+      "explanation": "A conjugação do presente da 1ª conjugação: am-o, am-as, am-at, am-amus, am-atis, am-ant. 3ª plural = amant."
+    },
+    {
+      "id": "ex051",
+      "type": "multiple_choice",
+      "level": 7,
+      "category": "verbos",
+      "xp": 15,
+      "question": "Como se diz 'nós somos' em latim?",
+      "options": [
+        "sum",
+        "es",
+        "sumus",
+        "sunt"
+      ],
+      "correct": 2,
+      "explanation": "O verbo 'sum' (ser) no presente: sum, es, est, sumus, estis, sunt. 1ª pessoa plural = sumus."
+    }
+  ]
+}
